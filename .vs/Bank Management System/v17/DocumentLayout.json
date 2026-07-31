@@ -1,0 +1,341 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\george\\source\\repos\\Bank Management System\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{02097714-14CE-453E-9A49-539B332CAABB}|Bank Management System\\Bank Management System.csproj|c:\\users\\george\\source\\repos\\bank management system\\bank management system\\bank management system.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{02097714-14CE-453E-9A49-539B332CAABB}|Bank Management System\\Bank Management System.csproj|solutionrelative:bank management system\\bank management system.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\MSBuild\\Current\\Bin\\amd64\\Microsoft.Common.CurrentVersion.targets||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{02097714-14CE-453E-9A49-539B332CAABB}|Bank Management System\\Bank Management System.csproj|c:\\users\\george\\source\\repos\\bank management system\\bank management system\\data\\configurations\\transactionconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{02097714-14CE-453E-9A49-539B332CAABB}|Bank Management System\\Bank Management System.csproj|solutionrelative:bank management system\\data\\configurations\\transactionconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{02097714-14CE-453E-9A49-539B332CAABB}|Bank Management System\\Bank Management System.csproj|c:\\users\\george\\source\\repos\\bank management system\\bank management system\\services\\bankservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{02097714-14CE-453E-9A49-539B332CAABB}|Bank Management System\\Bank Management System.csproj|solutionrelative:bank management system\\services\\bankservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{02097714-14CE-453E-9A49-539B332CAABB}|Bank Management System\\Bank Management System.csproj|c:\\users\\george\\source\\repos\\bank management system\\bank management system\\models\\account.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{02097714-14CE-453E-9A49-539B332CAABB}|Bank Management System\\Bank Management System.csproj|solutionrelative:bank management system\\models\\account.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{02097714-14CE-453E-9A49-539B332CAABB}|Bank Management System\\Bank Management System.csproj|c:\\users\\george\\source\\repos\\bank management system\\bank management system\\data\\configurations\\managerconfiguration .cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{02097714-14CE-453E-9A49-539B332CAABB}|Bank Management System\\Bank Management System.csproj|solutionrelative:bank management system\\data\\configurations\\managerconfiguration .cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{02097714-14CE-453E-9A49-539B332CAABB}|Bank Management System\\Bank Management System.csproj|c:\\users\\george\\source\\repos\\bank management system\\bank management system\\data\\configurations\\customerconfiguration .cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{02097714-14CE-453E-9A49-539B332CAABB}|Bank Management System\\Bank Management System.csproj|solutionrelative:bank management system\\data\\configurations\\customerconfiguration .cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{02097714-14CE-453E-9A49-539B332CAABB}|Bank Management System\\Bank Management System.csproj|c:\\users\\george\\source\\repos\\bank management system\\bank management system\\data\\configurations\\customeraccountconfiguration .cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{02097714-14CE-453E-9A49-539B332CAABB}|Bank Management System\\Bank Management System.csproj|solutionrelative:bank management system\\data\\configurations\\customeraccountconfiguration .cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{02097714-14CE-453E-9A49-539B332CAABB}|Bank Management System\\Bank Management System.csproj|c:\\users\\george\\source\\repos\\bank management system\\bank management system\\data\\configurations\\branchconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{02097714-14CE-453E-9A49-539B332CAABB}|Bank Management System\\Bank Management System.csproj|solutionrelative:bank management system\\data\\configurations\\branchconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{02097714-14CE-453E-9A49-539B332CAABB}|Bank Management System\\Bank Management System.csproj|c:\\users\\george\\source\\repos\\bank management system\\bank management system\\data\\bankdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{02097714-14CE-453E-9A49-539B332CAABB}|Bank Management System\\Bank Management System.csproj|solutionrelative:bank management system\\data\\bankdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{02097714-14CE-453E-9A49-539B332CAABB}|Bank Management System\\Bank Management System.csproj|c:\\users\\george\\source\\repos\\bank management system\\bank management system\\data\\configurations\\accountconfiguration .cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{02097714-14CE-453E-9A49-539B332CAABB}|Bank Management System\\Bank Management System.csproj|solutionrelative:bank management system\\data\\configurations\\accountconfiguration .cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{02097714-14CE-453E-9A49-539B332CAABB}|Bank Management System\\Bank Management System.csproj|c:\\users\\george\\source\\repos\\bank management system\\bank management system\\models\\branch.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{02097714-14CE-453E-9A49-539B332CAABB}|Bank Management System\\Bank Management System.csproj|solutionrelative:bank management system\\models\\branch.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{02097714-14CE-453E-9A49-539B332CAABB}|Bank Management System\\Bank Management System.csproj|c:\\users\\george\\source\\repos\\bank management system\\bank management system\\models\\transaction.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{02097714-14CE-453E-9A49-539B332CAABB}|Bank Management System\\Bank Management System.csproj|solutionrelative:bank management system\\models\\transaction.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{02097714-14CE-453E-9A49-539B332CAABB}|Bank Management System\\Bank Management System.csproj|c:\\users\\george\\source\\repos\\bank management system\\bank management system\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{02097714-14CE-453E-9A49-539B332CAABB}|Bank Management System\\Bank Management System.csproj|solutionrelative:bank management system\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{02097714-14CE-453E-9A49-539B332CAABB}|Bank Management System\\Bank Management System.csproj|c:\\users\\george\\source\\repos\\bank management system\\bank management system\\inputhelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{02097714-14CE-453E-9A49-539B332CAABB}|Bank Management System\\Bank Management System.csproj|solutionrelative:bank management system\\inputhelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{02097714-14CE-453E-9A49-539B332CAABB}|Bank Management System\\Bank Management System.csproj|c:\\users\\george\\source\\repos\\bank management system\\bank management system\\models\\customeraccount.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{02097714-14CE-453E-9A49-539B332CAABB}|Bank Management System\\Bank Management System.csproj|solutionrelative:bank management system\\models\\customeraccount.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{02097714-14CE-453E-9A49-539B332CAABB}|Bank Management System\\Bank Management System.csproj|c:\\users\\george\\source\\repos\\bank management system\\bank management system\\models\\customer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{02097714-14CE-453E-9A49-539B332CAABB}|Bank Management System\\Bank Management System.csproj|solutionrelative:bank management system\\models\\customer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{02097714-14CE-453E-9A49-539B332CAABB}|Bank Management System\\Bank Management System.csproj|c:\\users\\george\\source\\repos\\bank management system\\bank management system\\models\\manager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{02097714-14CE-453E-9A49-539B332CAABB}|Bank Management System\\Bank Management System.csproj|solutionrelative:bank management system\\models\\manager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{02097714-14CE-453E-9A49-539B332CAABB}|Bank Management System\\Bank Management System.csproj|c:\\users\\george\\source\\repos\\bank management system\\bank management system\\models\\enums.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{02097714-14CE-453E-9A49-539B332CAABB}|Bank Management System\\Bank Management System.csproj|solutionrelative:bank management system\\models\\enums.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{02097714-14CE-453E-9A49-539B332CAABB}|Bank Management System\\Bank Management System.csproj|c:\\users\\george\\source\\repos\\bank management system\\bank management system\\migrations\\20260731194508_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{02097714-14CE-453E-9A49-539B332CAABB}|Bank Management System\\Bank Management System.csproj|solutionrelative:bank management system\\migrations\\20260731194508_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Microsoft.Common.CurrentVersion.targets",
+              "DocumentMoniker": "C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\MSBuild\\Current\\Bin\\amd64\\Microsoft.Common.CurrentVersion.targets",
+              "RelativeDocumentMoniker": "..\\..\\..\\..\\..\\Program Files\\Microsoft Visual Studio\\2022\\Community\\MSBuild\\Current\\Bin\\amd64\\Microsoft.Common.CurrentVersion.targets",
+              "ToolTip": "C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\MSBuild\\Current\\Bin\\amd64\\Microsoft.Common.CurrentVersion.targets",
+              "RelativeToolTip": "..\\..\\..\\..\\..\\Program Files\\Microsoft Visual Studio\\2022\\Community\\MSBuild\\Current\\Bin\\amd64\\Microsoft.Common.CurrentVersion.targets",
+              "ViewState": "AgIAAG8UAAAAAAAAAAAqwBEVAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003801|",
+              "WhenOpened": "2026-07-31T19:45:38.237Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "BranchConfiguration.cs",
+              "DocumentMoniker": "C:\\Users\\george\\source\\repos\\Bank Management System\\Bank Management System\\Data\\Configurations\\BranchConfiguration.cs",
+              "RelativeDocumentMoniker": "Bank Management System\\Data\\Configurations\\BranchConfiguration.cs",
+              "ToolTip": "C:\\Users\\george\\source\\repos\\Bank Management System\\Bank Management System\\Data\\Configurations\\BranchConfiguration.cs",
+              "RelativeToolTip": "Bank Management System\\Data\\Configurations\\BranchConfiguration.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAqwCEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-31T19:39:56.579Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "TransactionConfiguration.cs",
+              "DocumentMoniker": "C:\\Users\\george\\source\\repos\\Bank Management System\\Bank Management System\\Data\\Configurations\\TransactionConfiguration.cs",
+              "RelativeDocumentMoniker": "Bank Management System\\Data\\Configurations\\TransactionConfiguration.cs",
+              "ToolTip": "C:\\Users\\george\\source\\repos\\Bank Management System\\Bank Management System\\Data\\Configurations\\TransactionConfiguration.cs",
+              "RelativeToolTip": "Bank Management System\\Data\\Configurations\\TransactionConfiguration.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-31T19:37:45.249Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "CustomerAccountConfiguration .cs",
+              "DocumentMoniker": "C:\\Users\\george\\source\\repos\\Bank Management System\\Bank Management System\\Data\\Configurations\\CustomerAccountConfiguration .cs",
+              "RelativeDocumentMoniker": "Bank Management System\\Data\\Configurations\\CustomerAccountConfiguration .cs",
+              "ToolTip": "C:\\Users\\george\\source\\repos\\Bank Management System\\Bank Management System\\Data\\Configurations\\CustomerAccountConfiguration .cs",
+              "RelativeToolTip": "Bank Management System\\Data\\Configurations\\CustomerAccountConfiguration .cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-31T19:24:28.796Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "CustomerConfiguration .cs",
+              "DocumentMoniker": "C:\\Users\\george\\source\\repos\\Bank Management System\\Bank Management System\\Data\\Configurations\\CustomerConfiguration .cs",
+              "RelativeDocumentMoniker": "Bank Management System\\Data\\Configurations\\CustomerConfiguration .cs",
+              "ToolTip": "C:\\Users\\george\\source\\repos\\Bank Management System\\Bank Management System\\Data\\Configurations\\CustomerConfiguration .cs",
+              "RelativeToolTip": "Bank Management System\\Data\\Configurations\\CustomerConfiguration .cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAA3wBwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-31T19:24:04.675Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Bank Management System.csproj",
+              "DocumentMoniker": "C:\\Users\\george\\source\\repos\\Bank Management System\\Bank Management System\\Bank Management System.csproj",
+              "RelativeDocumentMoniker": "Bank Management System\\Bank Management System.csproj",
+              "ToolTip": "C:\\Users\\george\\source\\repos\\Bank Management System\\Bank Management System\\Bank Management System.csproj",
+              "RelativeToolTip": "Bank Management System\\Bank Management System.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-07-31T19:15:46.564Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "20260731194508_InitialCreate.cs",
+              "DocumentMoniker": "C:\\Users\\george\\source\\repos\\Bank Management System\\Bank Management System\\Migrations\\20260731194508_InitialCreate.cs",
+              "RelativeDocumentMoniker": "Bank Management System\\Migrations\\20260731194508_InitialCreate.cs",
+              "ToolTip": "C:\\Users\\george\\source\\repos\\Bank Management System\\Bank Management System\\Migrations\\20260731194508_InitialCreate.cs",
+              "RelativeToolTip": "Bank Management System\\Migrations\\20260731194508_InitialCreate.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-31T19:45:08.835Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "BankService.cs",
+              "DocumentMoniker": "C:\\Users\\george\\source\\repos\\Bank Management System\\Bank Management System\\Services\\BankService.cs",
+              "RelativeDocumentMoniker": "Bank Management System\\Services\\BankService.cs",
+              "ToolTip": "C:\\Users\\george\\source\\repos\\Bank Management System\\Bank Management System\\Services\\BankService.cs",
+              "RelativeToolTip": "Bank Management System\\Services\\BankService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-31T19:18:36.996Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ManagerConfiguration .cs",
+              "DocumentMoniker": "C:\\Users\\george\\source\\repos\\Bank Management System\\Bank Management System\\Data\\Configurations\\ManagerConfiguration .cs",
+              "RelativeDocumentMoniker": "Bank Management System\\Data\\Configurations\\ManagerConfiguration .cs",
+              "ToolTip": "C:\\Users\\george\\source\\repos\\Bank Management System\\Bank Management System\\Data\\Configurations\\ManagerConfiguration .cs",
+              "RelativeToolTip": "Bank Management System\\Data\\Configurations\\ManagerConfiguration .cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAA1wBsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-31T19:21:53.894Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Account.cs",
+              "DocumentMoniker": "C:\\Users\\george\\source\\repos\\Bank Management System\\Bank Management System\\Models\\Account.cs",
+              "RelativeDocumentMoniker": "Bank Management System\\Models\\Account.cs",
+              "ToolTip": "C:\\Users\\george\\source\\repos\\Bank Management System\\Bank Management System\\Models\\Account.cs",
+              "RelativeToolTip": "Bank Management System\\Models\\Account.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAIA8wBIAAABNAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-31T19:15:09.248Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "BankDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\george\\source\\repos\\Bank Management System\\Bank Management System\\Data\\BankDbContext.cs",
+              "RelativeDocumentMoniker": "Bank Management System\\Data\\BankDbContext.cs",
+              "ToolTip": "C:\\Users\\george\\source\\repos\\Bank Management System\\Bank Management System\\Data\\BankDbContext.cs",
+              "RelativeToolTip": "Bank Management System\\Data\\BankDbContext.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAywBUAAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-31T19:16:20.776Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "AccountConfiguration .cs",
+              "DocumentMoniker": "C:\\Users\\george\\source\\repos\\Bank Management System\\Bank Management System\\Data\\Configurations\\AccountConfiguration .cs",
+              "RelativeDocumentMoniker": "Bank Management System\\Data\\Configurations\\AccountConfiguration .cs",
+              "ToolTip": "C:\\Users\\george\\source\\repos\\Bank Management System\\Bank Management System\\Data\\Configurations\\AccountConfiguration .cs",
+              "RelativeToolTip": "Bank Management System\\Data\\Configurations\\AccountConfiguration .cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAYwBsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-31T19:24:17.124Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "InputHelper.cs",
+              "DocumentMoniker": "C:\\Users\\george\\source\\repos\\Bank Management System\\Bank Management System\\InputHelper.cs",
+              "RelativeDocumentMoniker": "Bank Management System\\InputHelper.cs",
+              "ToolTip": "C:\\Users\\george\\source\\repos\\Bank Management System\\Bank Management System\\InputHelper.cs",
+              "RelativeToolTip": "Bank Management System\\InputHelper.cs",
+              "ViewState": "AgIAADAAAAAAAAAAAAAYwEAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-31T19:18:56.068Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\george\\source\\repos\\Bank Management System\\Bank Management System\\Program.cs",
+              "RelativeDocumentMoniker": "Bank Management System\\Program.cs",
+              "ToolTip": "C:\\Users\\george\\source\\repos\\Bank Management System\\Bank Management System\\Program.cs",
+              "RelativeToolTip": "Bank Management System\\Program.cs",
+              "ViewState": "AgIAALIAAAAAAAAAAAAYwMIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-31T19:08:37.651Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Branch.cs",
+              "DocumentMoniker": "C:\\Users\\george\\source\\repos\\Bank Management System\\Bank Management System\\Models\\Branch.cs",
+              "RelativeDocumentMoniker": "Bank Management System\\Models\\Branch.cs",
+              "ToolTip": "C:\\Users\\george\\source\\repos\\Bank Management System\\Bank Management System\\Models\\Branch.cs",
+              "RelativeToolTip": "Bank Management System\\Models\\Branch.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAYwBQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-31T19:10:39.756Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Transaction.cs",
+              "DocumentMoniker": "C:\\Users\\george\\source\\repos\\Bank Management System\\Bank Management System\\Models\\Transaction.cs",
+              "RelativeDocumentMoniker": "Bank Management System\\Models\\Transaction.cs",
+              "ToolTip": "C:\\Users\\george\\source\\repos\\Bank Management System\\Bank Management System\\Models\\Transaction.cs",
+              "RelativeToolTip": "Bank Management System\\Models\\Transaction.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAYwBMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-31T19:15:17.654Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "Enums.cs",
+              "DocumentMoniker": "C:\\Users\\george\\source\\repos\\Bank Management System\\Bank Management System\\Models\\Enums.cs",
+              "RelativeDocumentMoniker": "Bank Management System\\Models\\Enums.cs",
+              "ToolTip": "C:\\Users\\george\\source\\repos\\Bank Management System\\Bank Management System\\Models\\Enums.cs",
+              "RelativeToolTip": "Bank Management System\\Models\\Enums.cs",
+              "ViewState": "AgIAACAAAAAAAAAAAAAkwCkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-31T19:15:36.06Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Manager.cs",
+              "DocumentMoniker": "C:\\Users\\george\\source\\repos\\Bank Management System\\Bank Management System\\Models\\Manager.cs",
+              "RelativeDocumentMoniker": "Bank Management System\\Models\\Manager.cs",
+              "ToolTip": "C:\\Users\\george\\source\\repos\\Bank Management System\\Bank Management System\\Models\\Manager.cs",
+              "RelativeToolTip": "Bank Management System\\Models\\Manager.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAYwBIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-31T19:14:58.55Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Customer.cs",
+              "DocumentMoniker": "C:\\Users\\george\\source\\repos\\Bank Management System\\Bank Management System\\Models\\Customer.cs",
+              "RelativeDocumentMoniker": "Bank Management System\\Models\\Customer.cs",
+              "ToolTip": "C:\\Users\\george\\source\\repos\\Bank Management System\\Bank Management System\\Models\\Customer.cs",
+              "RelativeToolTip": "Bank Management System\\Models\\Customer.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAYwBUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-31T19:15:03.24Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "CustomerAccount.cs",
+              "DocumentMoniker": "C:\\Users\\george\\source\\repos\\Bank Management System\\Bank Management System\\Models\\CustomerAccount.cs",
+              "RelativeDocumentMoniker": "Bank Management System\\Models\\CustomerAccount.cs",
+              "ToolTip": "C:\\Users\\george\\source\\repos\\Bank Management System\\Bank Management System\\Models\\CustomerAccount.cs",
+              "RelativeToolTip": "Bank Management System\\Models\\CustomerAccount.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAYwBQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-31T19:15:13.653Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
